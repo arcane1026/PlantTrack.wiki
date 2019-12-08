@@ -1,1 +1,1 @@
-PlantTrack software by [Angelo Lagreca](https://github.com/arcane1026) and [Kennedy Richardson](https://github.com/kenn213).
+PlantTrack software by [Angelo LaGreca](https://github.com/arcane1026) and [Kennedy Richardson](https://github.com/kenn213).

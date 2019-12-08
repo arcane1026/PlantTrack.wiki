@@ -1,6 +1,6 @@
 # PlantTrack
-## PHP program for tracking commercial plants
-### Documentation
+PHP program for tracking commercial plants
+## Documentation
 * [Project Proposal](#)
 * [Use Case Diagram](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_Use_Case.pdf)
 * [Screen Prototypes](#)
@@ -9,6 +9,6 @@
 * [Class Diagram](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_Class.pdf)
 * [Sequence Diagram](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_Sequence.pdf)
 * [Gantt Chart](#)
-### Presentations
+## Presentations
 * [Mid-Term](#)
 * [Final](#)

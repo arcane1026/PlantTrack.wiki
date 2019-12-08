@@ -2,12 +2,12 @@
 ## PHP program for tracking commercial plants
 ### Documentation
 * [Project Proposal](#)
-* [Use Case Diagram](#)
+* [Use Case Diagram](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_Use_Case.pdf)
 * [Screen Prototypes](#)
 * [Entity Relationship Diagram](#)
-* [Activity Diagram](#)
-* [Class Diagram](#)
-* [Sequence Diagram](#)
+* [Activity Diagram](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_Activity.pdf)
+* [Class Diagram](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_Class.pdf)
+* [Sequence Diagram](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_Sequence.pdf)
 * [Gantt Chart](#)
 ### Presentations
 * [Mid-Term](#)

@@ -1,8 +1,6 @@
 # PlantTrack
 ### PHP program for tracking commercial plants.
-Bachelor Capstone Project
-Software Engineering Major
-Class of 2020 NEIT
+Bachelor Capstone Project, Software Engineering Major, Class of 2020 NEIT
 ## Documentation
 * [Project Proposal](#)
 * [Use Case Diagram](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_Use_Case.pdf)

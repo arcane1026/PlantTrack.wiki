@@ -5,14 +5,11 @@ Software Engineering Major
 Class of 2020  
 New England Institute of Technology
 ## Documentation
-* [Project Proposal](#)
+* [Project Proposal](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_ProjectProposal.pdf)
 * [Use Case Diagram](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_Use_Case.pdf)
-* [Prototype Screens](#)
-* [Entity Relationship Diagram](#)
+* [Prototype Screens](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_Screen_Prototypes.pdf)
+* [Entity Relationship Diagram](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_Entity_Relationships.png)
 * [Activity Diagram](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_Activity.pdf)
 * [Class Diagram](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_Class.pdf)
 * [Sequence Diagram](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_Sequence.pdf)
-* [Gantt Chart](#)
-## Presentations
-* [Mid-Term](#)
-* [Final](#)
+* [Gantt Chart](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_GanttChart.pdf)

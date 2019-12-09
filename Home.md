@@ -1,5 +1,5 @@
 # PlantTrack
-### PHP program for tracking commercial plants.
+### Plant tracking software helping to manage growing, testing, regulatory compliance and more.
 Bachelor Capstone Project, Software Engineering Major, Class of 2020 NEIT
 ## Documentation
 * [Project Proposal](#)

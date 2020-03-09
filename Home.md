@@ -13,3 +13,5 @@ New England Institute of Technology
 * [Class Diagram](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_Class.pdf)
 * [Sequence Diagram](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_Sequence.pdf)
 * [Gantt Chart](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_GanttChart.pdf)
+* [Technical Specification](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_TechnicalSpecification.pdf)
+* [Functional Specification](https://github.com/arcane1026/PlantTrack/blob/master/docs/BSCapstone_Group2_PlantTrack_FuntionalSpecification.pdf)
